@@ -101,10 +101,7 @@ DL_PR4A/
 
 ## GitHub Repository
 
-Repository URL: `REPLACE_WITH_YOUR_PUBLIC_GITHUB_REPOSITORY_URL`
+Repository URL: https://github.com/krishapatel79?tab=repositories
 
-## Video
+```
 
-Demo video (5 to 10 minutes, face + screen): `REPLACE_WITH_GOOGLE_DRIVE_OR_YOUTUBE_UNLISTED_LINK`
-
-File name: `DL_PR4A_YourName_GRID.mp4`
