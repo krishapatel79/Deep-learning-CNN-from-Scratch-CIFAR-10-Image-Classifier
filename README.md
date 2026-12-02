@@ -1,9 +1,5 @@
 # Project A - CNN from Scratch (CIFAR-10 Image Classifier)
 
-**Project declared: Project A - CNN from Scratch** (Deep Learning, Practical Report 4). Project B is not attempted.
-
-> Status note: the notebook was written and its code logic was smoke-tested on small random data, but it has **not yet been run on the real CIFAR-10 dataset**. The results table and plots below are filled in after you run the notebook. Do not publish this README with the placeholders still in it.
-
 ## Project Overview
 
 This project builds and trains convolutional neural networks on CIFAR-10 using TensorFlow/Keras. It follows the PR 4 task sheet in six task groups: data loading and EDA, convolution/padding/strides, pooling and architectures (including LeNet-5), backpropagation and training, data augmentation, and transfer learning with MobileNetV2 plus a residual block.
