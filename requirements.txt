@@ -1,0 +1,10 @@
+tensorflow>=2.12.0
+scikit-learn
+numpy
+matplotlib
+pandas
+scipy
+jinja2
+jupyter
+nbconvert
+ipykernel
